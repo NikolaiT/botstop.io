@@ -18,12 +18,11 @@ This repository holds no code. It explains what the site measures and how automa
   One row per stack, highest score first.
   Verdict cell: assets/meter/<score>.svg (there is one for every score from 0 to 100),
   then assets/verdict/<verdict>.svg: 45 and up automated, 18 and up suspicious, below that human.
-  Screenshot cell: the full page goes to screenshots/<slug>.png (or .jpg) and a 600 px wide crop of its
-  top, header to triggered detections, to screenshots/thumbs/<slug>.png (a whole page at
-  width 300 would be ~1,600 px tall). "pending" then becomes
-  <a href="screenshots/<slug>.png"><img src="screenshots/thumbs/<slug>.png" width="300" alt="<Stack> on botstop.io"></a>
+  Screenshot cell: the screenshot goes to screenshots/<slug>.png (or .jpg) and "pending" becomes
+  <a href="screenshots/<slug>.png">view</a>. Publishing (deploy/github.sh, in the app's repository) turns
+  the image into screenshots/<slug>.webp, at most 1600 px wide, and the link with it.
   Tested cell: the day of the visit, then the plan and settings it was made with.
-  The <th width>s keep the image columns from shrinking (GitHub lets an image in a table cell shrink
+  The <th width>s keep the Verdict images from shrinking (GitHub lets an image in a table cell shrink
   to nothing) and the Tested date from breaking at its hyphens; GitHub's widths include the 26 px padding.
 -->
 
@@ -35,7 +34,7 @@ This repository holds no code. It explains what the site measures and how automa
       <th align="right">Score</th>
       <th align="left" width="110">Verdict</th>
       <th align="left" width="130">Tested</th>
-      <th align="left" width="300">Screenshot</th>
+      <th align="left">Screenshot</th>
     </tr>
   </thead>
   <tbody>
@@ -45,7 +44,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/urlbox.png"><img src="screenshots/thumbs/urlbox.png" width="300" alt="Urlbox on botstop.io"></a></td>
+      <td><a href="screenshots/urlbox.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">2</td>
@@ -53,7 +52,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/microlink.png"><img src="screenshots/thumbs/microlink.png" width="300" alt="Microlink on botstop.io"></a></td>
+      <td><a href="screenshots/microlink.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">3</td>
@@ -61,7 +60,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/diffbot.png"><img src="screenshots/thumbs/diffbot.png" width="300" alt="Diffbot on botstop.io"></a></td>
+      <td><a href="screenshots/diffbot.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">4</td>
@@ -69,7 +68,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/scrapeninja.png"><img src="screenshots/thumbs/scrapeninja.png" width="300" alt="ScrapeNinja on botstop.io"></a></td>
+      <td><a href="screenshots/scrapeninja.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">5</td>
@@ -77,7 +76,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/zenrows-browser.png"><img src="screenshots/thumbs/zenrows-browser.png" width="300" alt="Zenrows browser on botstop.io"></a></td>
+      <td><a href="screenshots/zenrows-browser.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">6</td>
@@ -85,7 +84,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>proxy<br>headless browser</sub></td>
-      <td><a href="screenshots/scrapingant.png"><img src="screenshots/thumbs/scrapingant.png" width="300" alt="ScrapingAnt on botstop.io"></a></td>
+      <td><a href="screenshots/scrapingant.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">7</td>
@@ -93,7 +92,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser</sub></td>
-      <td><a href="screenshots/decodo.png"><img src="screenshots/thumbs/decodo.png" width="300" alt="Decodo on botstop.io"></a><br><sub>Decodo's Markdown of the page, not a screenshot</sub></td>
+      <td><a href="screenshots/decodo.webp">view</a><br><sub>Decodo's Markdown of the page, not a screenshot</sub></td>
     </tr>
     <tr>
       <td align="right">8</td>
@@ -101,7 +100,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>100</b></td>
       <td><img src="assets/meter/100.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser</sub></td>
-      <td><a href="screenshots/scrapingbee.png"><img src="screenshots/thumbs/scrapingbee.png" width="300" alt="ScrapingBee on botstop.io"></a></td>
+      <td><a href="screenshots/scrapingbee.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">9</td>
@@ -109,7 +108,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>98</b></td>
       <td><img src="assets/meter/98.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/hyperbrowser.png"><img src="screenshots/thumbs/hyperbrowser.png" width="300" alt="Hyperbrowser on botstop.io"></a></td>
+      <td><a href="screenshots/hyperbrowser.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">10</td>
@@ -117,7 +116,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>90</b></td>
       <td><img src="assets/meter/90.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser<br>max stealth</sub></td>
-      <td><a href="screenshots/firecrawl-agent.png"><img src="screenshots/thumbs/firecrawl-agent.png" width="300" alt="Firecrawl agent on botstop.io"></a></td>
+      <td><a href="screenshots/firecrawl-agent.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">11</td>
@@ -125,7 +124,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>85</b></td>
       <td><img src="assets/meter/85.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>default settings</sub></td>
-      <td><a href="screenshots/browserless.png"><img src="screenshots/thumbs/browserless.png" width="300" alt="Browserless on botstop.io"></a></td>
+      <td><a href="screenshots/browserless.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">12</td>
@@ -133,7 +132,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>85</b></td>
       <td><img src="assets/meter/85.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser</sub></td>
-      <td><a href="screenshots/zyte.png"><img src="screenshots/thumbs/zyte.png" width="300" alt="Zyte API on botstop.io"></a></td>
+      <td><a href="screenshots/zyte.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">13</td>
@@ -157,7 +156,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>55</b></td>
       <td><img src="assets/meter/55.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>default settings</sub></td>
-      <td><a href="screenshots/browser-use.png"><img src="screenshots/thumbs/browser-use.png" width="300" alt="Browser Use on botstop.io"></a></td>
+      <td><a href="screenshots/browser-use.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">16</td>
@@ -165,7 +164,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>45</b></td>
       <td><img src="assets/meter/45.svg" width="110" alt=""><br><img src="assets/verdict/automated.svg" height="20" alt="automated"></td>
       <td>2026-11-13<br><sub>free plan<br>default settings</sub></td>
-      <td><a href="screenshots/simplescraper.jpg"><img src="screenshots/thumbs/simplescraper.png" width="300" alt="Simplescraper on botstop.io"></a></td>
+      <td><a href="screenshots/simplescraper.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">17</td>
@@ -181,7 +180,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>33</b></td>
       <td><img src="assets/meter/33.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>default settings</sub></td>
-      <td><a href="screenshots/context-dev.png"><img src="screenshots/thumbs/context-dev.png" width="300" alt="Context.dev on botstop.io"></a></td>
+      <td><a href="screenshots/context-dev.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">19</td>
@@ -189,7 +188,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>33</b></td>
       <td><img src="assets/meter/33.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser</sub></td>
-      <td><a href="screenshots/scrape-do.png"><img src="screenshots/thumbs/scrape-do.png" width="300" alt="Scrape.do on botstop.io"></a></td>
+      <td><a href="screenshots/scrape-do.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">20</td>
@@ -197,7 +196,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>27</b></td>
       <td><img src="assets/meter/27.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>default settings</sub></td>
-      <td><a href="screenshots/lightpanda.png"><img src="screenshots/thumbs/lightpanda.png" width="300" alt="Lightpanda on botstop.io"></a><br><sub>Lightpanda's own render: it draws no pixels</sub></td>
+      <td><a href="screenshots/lightpanda.webp">view</a><br><sub>Lightpanda's own render: it draws no pixels</sub></td>
     </tr>
     <tr>
       <td align="right">21</td>
@@ -205,7 +204,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>25</b></td>
       <td><img src="assets/meter/25.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>headful, stealth<br>no GPU acceleration</sub></td>
-      <td><a href="screenshots/kernel.png"><img src="screenshots/thumbs/kernel.png" width="300" alt="Kernel on botstop.io"></a></td>
+      <td><a href="screenshots/kernel.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">22</td>
@@ -213,7 +212,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>25</b></td>
       <td><img src="assets/meter/25.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>Unblock Mode on</sub></td>
-      <td><a href="screenshots/scrapfly-cloud-browser.png"><img src="screenshots/thumbs/scrapfly-cloud-browser.png" width="300" alt="Scrapfly cloud browser on botstop.io"></a></td>
+      <td><a href="screenshots/scrapfly-cloud-browser.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">23</td>
@@ -221,7 +220,7 @@ This repository holds no code. It explains what the site measures and how automa
       <td align="right"><b>25</b></td>
       <td><img src="assets/meter/25.svg" width="110" alt=""><br><img src="assets/verdict/suspicious.svg" height="20" alt="suspicious"></td>
       <td>2026-11-13<br><sub>free plan<br>real browser</sub></td>
-      <td><a href="screenshots/scrapfly-screenshot-api.png"><img src="screenshots/thumbs/scrapfly-screenshot-api.png" width="300" alt="Scrapfly screenshot API on botstop.io"></a></td>
+      <td><a href="screenshots/scrapfly-screenshot-api.webp">view</a></td>
     </tr>
     <tr>
       <td align="right">24</td>
